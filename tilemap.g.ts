@@ -10,28 +10,26 @@ namespace myTiles {
     export const tile3 = image.ofBuffer(hex``);
     //% fixedInstance jres blockIdentity=images._tile
     export const tile4 = image.ofBuffer(hex``);
+    //% fixedInstance jres blockIdentity=images._tile
+    export const tile5 = image.ofBuffer(hex``);
 
     helpers._registerFactory("tilemap", function(name: string) {
         switch(helpers.stringTrim(name)) {
             case "level1":
-            case "level1":return tiles.createTilemap(hex`100010000c12121212121212121212121212120b11010101010101010101010101010113110101010101010101010101010101131101010101010101010101010101011311010101060202020202020601010113110101010202030303030202010101130701010102030101010103020101010a02020202020101021401010202020202020202020201010204010102020202020903030302010103030101020303030811010101020201010101020201010110110101010602020501020206010101101101010103030303010303030101011011010101010101010101010101010110110101010101010101010101010101100d0f0f0f0f0f0f0f0f0f0f0f0f0f0f0e`, img`
-2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 
-2 . . . . . . . . . . . . . . 2 
-2 . . . . . . . . . . . . . . 2 
-2 . . . . . . . . . . . . . . 2 
-2 . . . 2 . . . . . . 2 . . . 2 
-2 . . . . . . . . . . . . . . 2 
-2 . . . . . . . . . . . . . . 2 
-. . . . . . . . 2 . . . . . . . 
-. . . . . . . . . . . . . . . . 
-2 . . . . . . . . . . . . . . 2 
-2 . . . . . . . . . . . . . . 2 
-2 . . . 2 . . . . . . 2 . . . 2 
-2 . . . . . . . . . . . . . . 2 
-2 . . . . . . . . . . . . . . 2 
-2 . . . . . . . . . . . . . . 2 
-2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 
-`, [myTiles.transparency16,myTiles.tile1,sprites.dungeon.floorDark0,sprites.dungeon.hazardHole,sprites.dungeon.floorDark1,sprites.dungeon.floorDark3,sprites.dungeon.hazardSpike,sprites.dungeon.purpleInnerSouthEast,sprites.dungeon.purpleInnerNorthWest,sprites.dungeon.purpleInnerNorthEast,sprites.dungeon.purpleInnerSouthWest,sprites.dungeon.purpleOuterNorthEast,sprites.dungeon.purpleOuterNorthWest,sprites.dungeon.purpleOuterSouthEast,sprites.dungeon.purpleOuterSouthWest,sprites.dungeon.purpleOuterSouth1,sprites.dungeon.purpleOuterEast0,sprites.dungeon.purpleOuterWest0,sprites.dungeon.purpleOuterNorth0,sprites.dungeon.purpleOuterEast1,sprites.dungeon.chestClosed], TileScale.Sixteen);
+            case "level1":return tiles.createTilemap(hex`14000c0008070f070707070707070707070707070710070905030303080707070707070707070709030303060503030305040404040404040404040603030306050303030504040404040404040404060303030605030303020404040404040404040402030303060503030303030303030404040403030303030306050303030303030d01040403030e030303030306050303030201010104040401010101020303030605030303050404040404040404040406030303060503030305040404040404040404040603030306050303030c0a0a0a0a0a0a0a0a0a0a0b030303060c0a110a0a0a0a0a0a0a0a0a0a0a0a0a0a110a0b`, img`
+2 2 . 2 2 2 2 2 2 2 2 2 2 2 2 2 2 . 2 2 
+2 . . . 2 2 2 2 2 2 2 2 2 2 2 2 . . . 2 
+2 . . . 2 . . . . . . . . . . 2 . . . 2 
+2 . . . 2 . . . . . . . . . . 2 . . . 2 
+2 . . . 2 . . . . . . . . . . 2 . . . 2 
+2 . . . . . . . . . . . . . . . . . . 2 
+2 . . . . . . . . . . . . . . . . . . 2 
+2 . . . 2 . . . . . . . . . . 2 . . . 2 
+2 . . . 2 . . . . . . . . . . 2 . . . 2 
+2 . . . 2 . . . . . . . . . . 2 . . . 2 
+2 . . . 2 2 2 2 2 2 2 2 2 2 2 2 . . . 2 
+2 2 . 2 2 2 2 2 2 2 2 2 2 2 2 2 2 . 2 2 
+`, [myTiles.transparency16,sprites.dungeon.hazardHole,sprites.dungeon.hazardSpike,sprites.dungeon.floorDark0,myTiles.tile1,sprites.dungeon.purpleOuterWest0,sprites.dungeon.purpleOuterEast1,sprites.dungeon.purpleOuterNorth0,sprites.dungeon.purpleOuterNorthWest,sprites.dungeon.purpleOuterNorthEast,sprites.dungeon.purpleOuterSouth1,sprites.dungeon.purpleOuterSouthWest,sprites.dungeon.purpleOuterSouthEast,sprites.dungeon.floorDark3,sprites.dungeon.floorDark1,sprites.dungeon.doorOpenNorth,sprites.dungeon.doorLockedNorth,sprites.dungeon.doorOpenSouth], TileScale.Sixteen);
         }
         return null;
     })
@@ -48,6 +46,8 @@ namespace myTiles {
             case "tile3":return tile3;
             case "myTile8":
             case "tile4":return tile4;
+            case "myTile9":
+            case "tile5":return tile5;
         }
         return null;
     })
